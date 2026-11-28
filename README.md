@@ -14,3 +14,16 @@ that does not define its own copy:
 
 To override any of these for a specific repository, commit a file with the
 same name in that repository.
+
+## Maintenance
+
+These files are the default for every repository in the organization, so
+changes apply broadly. The layout is verified on every push by the
+[structure check](.github/workflows/structure-check.yml) workflow, and the
+same rules can run locally through the pre-commit hook declared in
+[`.pre-commit-hooks.yaml`](.pre-commit-hooks.yaml). Keep the wording
+organization-neutral and land changes through a pull request.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
