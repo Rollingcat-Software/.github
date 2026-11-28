@@ -9,6 +9,7 @@
 allowed_root_files:
   - "CODE_OF_CONDUCT.md"
   - "CONTRIBUTING.md"
+  - "LICENSE"
   - "README.md"
   - "SECURITY.md"
   - "SUPPORT.md"
